@@ -92,6 +92,22 @@ body.dark-mode #themeToggle::before {
     color: var(--text-color);
 }
 
+/* Bigger header text on phones */
+@media (max-width: 600px) {
+    .header {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 16vw;
+        line-height: 1.1;
+    }
+
+    .header p {
+        font-size: 8vw;
+    }
+}
+
 /* Main content */
 .main-content {
     width: 100%;
