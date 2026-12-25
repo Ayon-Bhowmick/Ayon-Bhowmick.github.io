@@ -9,11 +9,11 @@ document.addEventListener("DOMContentLoaded", () => {
     let greeting;
 
     if (currentHour < 12) {
-        greeting = "Good Morning,";
+        greeting = "Good morning";
     } else if (currentHour < 18) {
-        greeting = "Good Afternoon,";
+        greeting = "Good afternoon";
     } else {
-        greeting = "Good Evening,";
+        greeting = "Good evening";
     }
 
     greetingElement.textContent = greeting;

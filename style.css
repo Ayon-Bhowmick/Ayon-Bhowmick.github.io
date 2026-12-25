@@ -8,12 +8,14 @@
     --bg-color: #F2F0EF;
     --text-color: #111;
     --accent-color: #555;
+    --muted-color: #555;
 }
 
 body.dark-mode {
     --bg-color: #121212;
     --text-color: #f5f5f5;
     --accent-color: #945197;
+    --muted-color: #b0b0b0;
 }
 
 body {
@@ -80,7 +82,7 @@ body.dark-mode #themeToggle::before {
 
 .header p {
     font-size: max(4vw, 1.5rem);
-    color: var(--accent-color);
+    color: var(--muted-color);
     margin-top: 10px;
 }
 
@@ -96,6 +98,8 @@ body.dark-mode #themeToggle::before {
 @media (max-width: 600px) {
     .header {
         padding: 20px;
+        /* Safari shows the page below its floating address bar, which 100vh leaves out */
+        margin-bottom: 80px;
     }
 
     .header h1 {
@@ -136,7 +140,7 @@ p {
 }
 
 .highlight {
-    color: var(--accent-color);
+    color: var(--muted-color);
     font-weight: bold;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -180,7 +184,7 @@ p {
     border-right: 2px solid var(--accent-color);
 }
 
-.box h3 {
+h3 {
     font-size: 1.2em;
     font-weight: 500;
     color: var(--text-color);
@@ -204,12 +208,6 @@ p {
     padding-top: 40px;
     margin: 0;
     padding: 0 20px;
-}
-
-#skills h2 {
-    font-size: 2em;
-    margin-bottom: 20px;
-    color: var(--text-color);
 }
 
 .skills-list {
@@ -250,7 +248,7 @@ a {
 }
 
 a:hover {
-    color: var(--accent-color)
+    color: var(--muted-color)
 }
 
 .skill-group {
@@ -258,9 +256,6 @@ a:hover {
 }
 
 .skill-group h3 {
-    font-size: 1em;
-    font-weight: 600;
-    color: var(--accent-color);
     margin-bottom: 8px;
 }
 
