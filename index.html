@@ -11,24 +11,30 @@
 
     <header class="header">
         <h1>Ayon Bhowmick</h1>
-        <p>Software Developer</p>
+        <p>Data Engineer</p>
     </header>
 
     <main class="main-content">
         <section id="about">
             <h2>About Me</h2>
-            <p><span id="greeting"></span> my name is Ayon Bhowmick, pronounced like ion. I'm a software developer specializing data architecture and data engineering. </p>
+            <p><span id="greeting"></span> my name is Ayon Bhowmick, pronounced like ion. I'm a data engineer at Fidelity Investments in Raleigh, NC, specializing in data architecture, ETL pipelines, and the databases and APIs behind internal enterprise platforms. Outside of work I build AI tools, like a self-hosted personal assistant.</p>
         </section>
 
         <section id="projects">
             <h2>Projects</h2>
             <div class="box-list">
                 <div class="box">
+                    <h3>Personal AI Assistant</h3>
+                    <h5>April 2026 - Present</h5>
+                    <p>I built and self-host a proactive AI assistant on a Proxmox server (Ubuntu LXC + Docker), accessible privately over Tailscale.
+                        It integrates Gmail (OAuth2), Apple Calendar (CalDAV), Trello, and real-time maps and weather APIs to flag scheduling conflicts,
+                        travel time issues, and email action items unprompted. It uses vector memory in Chroma DB and n8n workflows with push
+                        notifications through ntfy. Built with Claude, FastAPI, React.js, SQLite, and Docker.</p>
+                </div>
+                <div class="box">
                     <h3>Supreme Court Case Semantic Search and Chat Bot</h3>
                     <h5>June - July 2023</h5>
-                    <p>I made a chatbot knowledgeable in constitutional law. This was done by creating vector embeddings of the
-                        contents of all supreme court rulings and storing them in a Chroma vector database. This allowed a simple
-                        chatbot to answer questions with context given by the cases.</p>
+                    <p>I built a semantic search pipeline that scrapes 20,000+ Supreme Court opinions with Selenium and stores their vector embeddings in a Chroma vector database, allowing natural language queries on case precedent. I then integrated an open-source Hugging Face chatbot with retrieval augmented generation (RAG) to answer legal questions, improving answer quality and reducing hallucinations.</p>
                 </div>
                 <div class="box">
                     <h3>MNIST Classification Neural Network Without ML Libraries</h3>
@@ -84,95 +90,150 @@
 
             <section id="skills">
                 <h2>Skills</h2>
-                <div class="skills-list">
-                    <div class="skill">Python</div>
-                    <div class="skill">Java</div>
-                    <div class="skill">Javascript</div>
-                    <div class="skill">Typescript</div>
-                    <div class="skill">C/C++</div>
-                    <div class="skill">R</div>
-                    <div class="skill">Bash</div>
-                    <div class="skill">SQL</div>
-                    <div class="skill">PL/SQL</div>
-                    <div class="skill">HTML5/CSS</div>
-                    <div class="skill">PyTorch</div>
-                    <div class="skill">NumPy</div>
-                    <div class="skill">Matplotlib</div>
-                    <div class="skill">OpenCV</div>
-                    <div class="skill">Computer Vision</div>
-                    <div class="skill">Pandas</div>
-                    <div class="skill">PowerBI</div>
-                    <div class="skill">Tableau</div>
-                    <div class="skill">LangChain</div>
-                    <div class="skill">Weka</div>
-                    <div class="skill">PostgreSQL</div>
-                    <div class="skill">Oracle Database</div>
-                    <div class="skill">Snowflake</div>
-                    <div class="skill">Redis</div>
-                    <div class="skill">MongoDB</div>
-                    <div class="skill">ChromaDB</div>
-                    <div class="skill">Fast API</div>
-                    <div class="skill">Spark</div>
-                    <div class="skill">React.js</div>
-                    <div class="skill">Next.js</div>
-                    <div class="skill">Node.js</div>
-                    <div class="skill">Gatsby</div>
-                    <div class="skill">Sass</div>
-                    <div class="skill">Heroku</div>
-                    <div class="skill">React-Native</div>
-                    <div class="skill">Expo</div>
-                    <div class="skill">Electron</div>
-                    <div class="skill">Tk GUI (Tkinter)</div>
-                    <div class="skill">GNU</div>
-                    <div class="skill">Maven</div>
-                    <div class="skill">Docker</div>
-                    <div class="skill">VirtualBox</div>
-                    <div class="skill">Control-M</div>
-                    <div class="skill">Selenium</div>
-                    <div class="skill">Postman</div>
-                    <div class="skill">Insomnia</div>
-                    <div class="skill">Trello</div>
-                    <div class="skill">Jira</div>
-                    <div class="skill">WinSCP</div>
-                    <div class="skill">Windows</div>
-                    <div class="skill">Linux</div>
-                    <div class="skill">AWS</div>
-            </div>
-        </section>
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill">Python</div>
+                        <div class="skill">SQL (PostgreSQL, PL/pgSQL, ANSI SQL, SQLite)</div>
+                        <div class="skill">JavaScript</div>
+                        <div class="skill">TypeScript</div>
+                        <div class="skill">Java</div>
+                        <div class="skill">C/C++</div>
+                        <div class="skill">Rust</div>
+                        <div class="skill">R</div>
+                        <div class="skill">Bash</div>
+                        <div class="skill">HTML5/CSS</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Data &amp; Orchestration</h3>
+                    <div class="skills-list">
+                        <div class="skill">Spark</div>
+                        <div class="skill">Kafka</div>
+                        <div class="skill">NiFi</div>
+                        <div class="skill">Control-M</div>
+                        <div class="skill">n8n</div>
+                        <div class="skill">Pandas</div>
+                        <div class="skill">NumPy</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Cloud &amp; Infra</h3>
+                    <div class="skills-list">
+                        <div class="skill">AWS (Lambda, S3, EKS, EC2, Glue, Athena, ElastiCache)</div>
+                        <div class="skill">Docker</div>
+                        <div class="skill">Kubernetes</div>
+                        <div class="skill">Jenkins</div>
+                        <div class="skill">Linux</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>ML &amp; AI</h3>
+                    <div class="skills-list">
+                        <div class="skill">PyTorch</div>
+                        <div class="skill">Scikit-learn</div>
+                        <div class="skill">LangChain</div>
+                        <div class="skill">LangGraph</div>
+                        <div class="skill">Chroma DB</div>
+                        <div class="skill">OpenCV</div>
+                        <div class="skill">Hugging Face</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Databases &amp; Frameworks</h3>
+                    <div class="skills-list">
+                        <div class="skill">PostgreSQL</div>
+                        <div class="skill">Oracle Database</div>
+                        <div class="skill">Snowflake</div>
+                        <div class="skill">MongoDB</div>
+                        <div class="skill">Redis</div>
+                        <div class="skill">Selenium</div>
+                        <div class="skill">Beautiful Soup</div>
+                        <div class="skill">FastAPI</div>
+                        <div class="skill">Spring API</div>
+                        <div class="skill">React.js</div>
+                        <div class="skill">Next.js</div>
+                        <div class="skill">Node.js</div>
+                        <div class="skill">React-Native</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>BI &amp; Visualization</h3>
+                    <div class="skills-list">
+                        <div class="skill">Power BI</div>
+                        <div class="skill">Tableau</div>
+                        <div class="skill">QuickSight</div>
+                        <div class="skill">Matplotlib</div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill">Maven</div>
+                        <div class="skill">Postman</div>
+                        <div class="skill">Trello</div>
+                        <div class="skill">Jira</div>
+                    </div>
+                </div>
+            </section>
 
         <section id="xp">
             <h2>Experience</h2>
             <div class="box-list">
                 <div class="box">
-                    <h3>Computer Science B.S. w/ Data Science Minor from Lehigh University</h3>
-                    <h5>August 2020 - May 2024</h5>
-                    <p>Through my time at Lehigh University </p>
+                    <h3>Data Engineer at Fidelity Investments</h3>
+                    <h5>June 2025 - Present</h5>
+                    <h5><em>PostgreSQL, Oracle, Pandas, Control-M, AWS (EKS, EC2)</em></h5>
+                    <ul>
+                        <li>Implemented the data model and PL/pgSQL stored procedures powering the API layer of an in-house agile planning platform, supporting the company's migration away from Jira Align and saving $15 million in licensing costs annually</li>
+                        <li>Engineered ETL pipelines to migrate tens of thousands of work items from Jira Align into the internal platform with full data integrity</li>
+                        <li>Independently migrated a downstream enterprise application off Jira Align and provided technical integration support to 3 additional teams doing the same</li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <h3>Associate Data Engineer at Fidelity Investments</h3>
+                    <h5>June 2024 - June 2025</h5>
+                    <h5><em>Snowflake, PostgreSQL, Oracle, Dataverse, Control-M, NiFi, Spring API, AWS (EKS, EC2)</em></h5>
+                    <ul>
+                        <li>Developed and maintained a time tracking platform used weekly by 24,000+ associates, orchestrating daily data pipelines to enable accurate enterprise-wide reporting</li>
+                        <li>Created a management app for senior leadership to efficiently allocate Agile initiatives to their reports, increasing top-down visibility and reducing manual planning overhead across the enterprise</li>
+                    </ul>
                 </div>
                 <div class="box">
                     <h3>Data Engineering Intern at Fidelity Investments</h3>
                     <h5>June 2023 - August 2023</h5>
-                    <p>During my internship I worked on internal tooling to assist upper level management gain insight on </p>
+                    <h5><em>Snowflake, PostgreSQL, Pandas, FastAPI, React.js, Microsoft 365 Graph, AWS (EKS)</em></h5>
+                    <ul>
+                        <li>Built a tool to create and populate mailing lists based on the organizational structure found in a graph database</li>
+                        <li>Created a full-stack app to capture and analyze self-reported squad-level skill data, providing leadership with actionable data to close skill gaps and optimize team capabilities</li>
+                    </ul>
                 </div>
                 <div class="box">
-                    <h3>Associate Data Engineer at Fidelity Investments</h3>
-                    <h5>Jun 2024 - Present</h5>
-                    <p></p>
-                </div>
-                <div class="box">
-                    <h3>Undergraduate Teaching Assistant at Lehigh University</h3>
+                    <h3>Software Engineering Teaching Assistant at Lehigh University</h3>
                     <h5>August 2022 - December 2023</h5>
-                    <p></p>
+                    <ul>
+                        <li>Led office hours and project reviews with students to assist with the development and debugging process and facilitate agile methodologies</li>
+                        <li>Graded students' project submissions, codebases, and final exams</li>
+                    </ul>
                 </div>
                 <div class="box">
                     <h3>Winner of Hackrithmitic 2 Best Use of NLP and Third Place Overall</h3>
-                    <h5>January 2023</h5>
-                    <p>
-                    </p>
+                    <h5>January 2022</h5>
+                    <h5><em>PostgreSQL, FastAPI, Cohere, React.js</em></h5>
+                    <ul>
+                        <li>Developed a full-stack airline review website that used user comments to generate sentiment-based ratings</li>
+                    </ul>
                 </div>
                 <div class="box">
                     <h3>Winner of HackHolyoke Best Sustainability Hack</h3>
                     <h5>November 2021</h5>
-                    <p></p>
+                    <ul>
+                        <li>Won for Sus Foods, a web app that tracks the expiration dates of perishables</li>
+                    </ul>
+                </div>
+                <div class="box">
+                    <h3>Computer Science B.S. w/ Data Science Minor from Lehigh University</h3>
+                    <h5>August 2020 - May 2024</h5>
                 </div>
             </div>
         </section>
@@ -180,7 +241,8 @@
         <section id="contact">
             <h2>Contact</h2>
             <p>Feel free to reach out and learn more about me through these channels:</p>
-            <p><a href="mailto:ayon.bhowmick2002@gmail.com">Ayon.Bhowmick2002@gmail.com</a></p>
+            <p><a href="Ayon-Bhowmick-Resume.pdf">Resume</a></p>
+            <p><a href="mailto:ayonbhowmick2002@gmail.com">ayonbhowmick2002@gmail.com</a></p>
             <p><a href="https://github.com/Ayon-Bhowmick">Github.com/Ayon-Bhowmick</a></p>
             <p><a href="https://www.linkedin.com/in/ayon-bhowmick-40685a226/">LinkedIn.com/in/Ayon-Bhowmick-40685a226</a></p>
             <p><a href="https://devpost.com/ayon-bhowmick">DevPost.com/Ayon-Bhowmick</a></p>

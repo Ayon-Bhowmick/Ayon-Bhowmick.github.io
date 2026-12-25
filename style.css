@@ -231,3 +231,24 @@ a {
 a:hover {
     color: var(--accent-color)
 }
+
+.skill-group {
+    margin-bottom: 20px;
+}
+
+.skill-group h3 {
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-bottom: 8px;
+}
+
+.box ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.box li {
+    font-size: 0.9em;
+    margin-bottom: 6px;
+}
