@@ -434,6 +434,17 @@ footer h2 {
 
 /* Phones and small tablets */
 @media (max-width: 760px) {
+    /* No strip: just the floating buttons. Zero height so taps between them reach the page */
+    .corner-buttons {
+        height: 0;
+        background-color: transparent;
+    }
+
+    /* Safari shows the page below its floating address bar, which 100svh leaves out */
+    .header {
+        margin-bottom: 120px;
+    }
+
     .project-intro,
     .details > div,
     .small-builds li {
