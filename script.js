@@ -1,20 +1,23 @@
-const themeToggle = document.getElementById('themeToggle');
-themeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('dark-mode');
-});
+// Dark mode, remembered between visits
+const root = document.documentElement;
 
-document.addEventListener("DOMContentLoaded", () => {
-    const greetingElement = document.getElementById("greeting");
-    const currentHour = new Date().getHours();
-    let greeting;
-
-    if (currentHour < 12) {
-        greeting = "Good morning";
-    } else if (currentHour < 18) {
-        greeting = "Good afternoon";
-    } else {
-        greeting = "Good evening";
+document.getElementById("themeToggle").addEventListener("click", () => {
+    const isDark = root.classList.toggle("dark-mode");
+    try {
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+    } catch (e) {
+        // Storage is blocked (some private windows). The button still works.
     }
-
-    greetingElement.textContent = greeting;
 });
+
+// Greeting based on the visitor's local time
+const hour = new Date().getHours();
+let greeting = "Good evening";
+
+if (hour < 12) {
+    greeting = "Good morning";
+} else if (hour < 18) {
+    greeting = "Good afternoon";
+}
+
+document.getElementById("greeting").textContent = greeting;
